@@ -2,6 +2,8 @@
 
 A meta-skill and CLI linter that restructures large, evolving Agent Skills for **optimal gradual discovery**, **minimal context usage**, **proactive pitfall avoidance**, and **informed decision-making**—without sacrificing technical depth.
 
+![Skills Optimizer — 3-Tier Gradual Discovery Architecture](assets/architecture-dag.jpg)
+
 ---
 
 ## Why This Exists (The Problem with Growing Skills)

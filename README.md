@@ -1,4 +1,4 @@
-# Agent Skills
+# @uraimo Agent Skills
 
 A collection of skills for AI agents, that simplify the life of the human sometimes.
 
